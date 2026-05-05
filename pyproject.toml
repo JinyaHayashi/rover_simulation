@@ -1,0 +1,11 @@
+[project]
+name = "rover_package"
+version = "0.1.0"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}

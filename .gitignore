@@ -1,0 +1,25 @@
+# 仮想環境
+.venv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# データ
+data/*
+!data/.gitkeep
+
+# ローカル設定
+local/*
+!local/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+
+# VS Code
+.vscode/

@@ -1,0 +1,8 @@
+pyproject.toml
+src/rover_package/__init__.py
+src/rover_package.egg-info/PKG-INFO
+src/rover_package.egg-info/SOURCES.txt
+src/rover_package.egg-info/dependency_links.txt
+src/rover_package.egg-info/requires.txt
+src/rover_package.egg-info/top_level.txt
+tests/test_core.py
